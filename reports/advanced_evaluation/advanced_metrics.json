@@ -1,0 +1,1910 @@
+{
+  "generated_at": "2026-12-13 18:32:28 UTC",
+  "cross_validation": {
+    "n_splits": 5,
+    "total_samples": 6335,
+    "models": {
+      "Logistic Regression": {
+        "folds": [
+          {
+            "fold": 1,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9234,
+            "precision_weighted": 0.9238,
+            "recall_weighted": 0.9234,
+            "f1_weighted": 0.9234,
+            "f1_macro": 0.9234,
+            "roc_auc": 0.982
+          },
+          {
+            "fold": 2,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9258,
+            "precision_weighted": 0.9258,
+            "recall_weighted": 0.9258,
+            "f1_weighted": 0.9258,
+            "f1_macro": 0.9258,
+            "roc_auc": 0.981
+          },
+          {
+            "fold": 3,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9313,
+            "precision_weighted": 0.9335,
+            "recall_weighted": 0.9313,
+            "f1_weighted": 0.9312,
+            "f1_macro": 0.9313,
+            "roc_auc": 0.9865
+          },
+          {
+            "fold": 4,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9274,
+            "precision_weighted": 0.928,
+            "recall_weighted": 0.9274,
+            "f1_weighted": 0.9274,
+            "f1_macro": 0.9274,
+            "roc_auc": 0.9806
+          },
+          {
+            "fold": 5,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9195,
+            "precision_weighted": 0.9199,
+            "recall_weighted": 0.9195,
+            "f1_weighted": 0.9195,
+            "f1_macro": 0.9195,
+            "roc_auc": 0.9768
+          }
+        ],
+        "summary": {
+          "accuracy": {
+            "mean": 0.9255,
+            "std": 0.0044,
+            "min": 0.9195,
+            "max": 0.9313
+          },
+          "precision_weighted": {
+            "mean": 0.9262,
+            "std": 0.0051,
+            "min": 0.9199,
+            "max": 0.9335
+          },
+          "recall_weighted": {
+            "mean": 0.9255,
+            "std": 0.0044,
+            "min": 0.9195,
+            "max": 0.9313
+          },
+          "f1_weighted": {
+            "mean": 0.9255,
+            "std": 0.0044,
+            "min": 0.9195,
+            "max": 0.9312
+          },
+          "f1_macro": {
+            "mean": 0.9255,
+            "std": 0.0044,
+            "min": 0.9195,
+            "max": 0.9313
+          },
+          "roc_auc": {
+            "mean": 0.9814,
+            "std": 0.0035,
+            "min": 0.9768,
+            "max": 0.9865
+          }
+        },
+        "oof_metrics": {
+          "accuracy": 0.9255,
+          "precision": 0.9259,
+          "recall": 0.9255,
+          "f1_score": 0.9255,
+          "confusion_matrix": [
+            [
+              2979,
+              185
+            ],
+            [
+              287,
+              2884
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.91      0.94      0.93      3164\n        REAL       0.94      0.91      0.92      3171\n\n    accuracy                           0.93      6335\n   macro avg       0.93      0.93      0.93      6335\nweighted avg       0.93      0.93      0.93      6335\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.9121249234537661,
+              "recall": 0.9415297092288243,
+              "f1-score": 0.9265940902021773,
+              "support": 3164.0
+            },
+            "REAL": {
+              "precision": 0.9397197784294559,
+              "recall": 0.9094922737306843,
+              "f1-score": 0.9243589743589744,
+              "support": 3171.0
+            },
+            "accuracy": 0.9254932912391476,
+            "macro avg": {
+              "precision": 0.925922350941611,
+              "recall": 0.9255109914797544,
+              "f1-score": 0.9254765322805758,
+              "support": 6335.0
+            },
+            "weighted avg": {
+              "precision": 0.9259375967178407,
+              "recall": 0.9254932912391476,
+              "f1-score": 0.9254752974099443,
+              "support": 6335.0
+            }
+          }
+        },
+        "oof_roc_auc": 0.9812,
+        "oof_pr_auc": 0.9816
+      },
+      "Multinomial Naive Bayes": {
+        "folds": [
+          {
+            "fold": 1,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.91,
+            "precision_weighted": 0.9104,
+            "recall_weighted": 0.91,
+            "f1_weighted": 0.91,
+            "f1_macro": 0.91,
+            "roc_auc": 0.9654
+          },
+          {
+            "fold": 2,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9108,
+            "precision_weighted": 0.9109,
+            "recall_weighted": 0.9108,
+            "f1_weighted": 0.9108,
+            "f1_macro": 0.9108,
+            "roc_auc": 0.9681
+          },
+          {
+            "fold": 3,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9045,
+            "precision_weighted": 0.9074,
+            "recall_weighted": 0.9045,
+            "f1_weighted": 0.9043,
+            "f1_macro": 0.9043,
+            "roc_auc": 0.9683
+          },
+          {
+            "fold": 4,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.9069,
+            "precision_weighted": 0.9076,
+            "recall_weighted": 0.9069,
+            "f1_weighted": 0.9068,
+            "f1_macro": 0.9068,
+            "roc_auc": 0.9664
+          },
+          {
+            "fold": 5,
+            "train_size": 5068,
+            "val_size": 1267,
+            "vocab_size": 15000,
+            "accuracy": 0.8856,
+            "precision_weighted": 0.887,
+            "recall_weighted": 0.8856,
+            "f1_weighted": 0.8855,
+            "f1_macro": 0.8855,
+            "roc_auc": 0.953
+          }
+        ],
+        "summary": {
+          "accuracy": {
+            "mean": 0.9036,
+            "std": 0.0104,
+            "min": 0.8856,
+            "max": 0.9108
+          },
+          "precision_weighted": {
+            "mean": 0.9047,
+            "std": 0.01,
+            "min": 0.887,
+            "max": 0.9109
+          },
+          "recall_weighted": {
+            "mean": 0.9036,
+            "std": 0.0104,
+            "min": 0.8856,
+            "max": 0.9108
+          },
+          "f1_weighted": {
+            "mean": 0.9035,
+            "std": 0.0104,
+            "min": 0.8855,
+            "max": 0.9108
+          },
+          "f1_macro": {
+            "mean": 0.9035,
+            "std": 0.0104,
+            "min": 0.8855,
+            "max": 0.9108
+          },
+          "roc_auc": {
+            "mean": 0.9642,
+            "std": 0.0064,
+            "min": 0.953,
+            "max": 0.9683
+          }
+        },
+        "oof_metrics": {
+          "accuracy": 0.9036,
+          "precision": 0.9044,
+          "recall": 0.9036,
+          "f1_score": 0.9035,
+          "confusion_matrix": [
+            [
+              2930,
+              234
+            ],
+            [
+              377,
+              2794
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.89      0.93      0.91      3164\n        REAL       0.92      0.88      0.90      3171\n\n    accuracy                           0.90      6335\n   macro avg       0.90      0.90      0.90      6335\nweighted avg       0.90      0.90      0.90      6335\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.8859993952222558,
+              "recall": 0.9260429835651075,
+              "f1-score": 0.9055787358986246,
+              "support": 3164.0
+            },
+            "REAL": {
+              "precision": 0.9227212681638045,
+              "recall": 0.881110059918007,
+              "f1-score": 0.9014357154379739,
+              "support": 3171.0
+            },
+            "accuracy": 0.9035516969218627,
+            "macro avg": {
+              "precision": 0.9043603316930302,
+              "recall": 0.9035765217415572,
+              "f1-score": 0.9035072256682992,
+              "support": 6335.0
+            },
+            "weighted avg": {
+              "precision": 0.9043806200206223,
+              "recall": 0.9035516969218627,
+              "f1-score": 0.9035049367067187,
+              "support": 6335.0
+            }
+          }
+        },
+        "oof_roc_auc": 0.9641,
+        "oof_pr_auc": 0.9658
+      }
+    }
+  },
+  "holdout_evaluation": {
+    "test_samples": 1267,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.929,
+        "precision": 0.9296,
+        "recall": 0.929,
+        "f1_score": 0.9289,
+        "confusion_matrix": [
+          [
+            600,
+            33
+          ],
+          [
+            57,
+            577
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.91      0.95      0.93       633\n        REAL       0.95      0.91      0.93       634\n\n    accuracy                           0.93      1267\n   macro avg       0.93      0.93      0.93      1267\nweighted avg       0.93      0.93      0.93      1267\n",
+        "classification_report_dict": {
+          "FAKE": {
+            "precision": 0.91324200913242,
+            "recall": 0.9478672985781991,
+            "f1-score": 0.9302325581395349,
+            "support": 633.0
+          },
+          "REAL": {
+            "precision": 0.9459016393442623,
+            "recall": 0.9100946372239748,
+            "f1-score": 0.927652733118971,
+            "support": 634.0
+          },
+          "accuracy": 0.9289660615627466,
+          "macro avg": {
+            "precision": 0.9295718242383412,
+            "recall": 0.928980967901087,
+            "f1-score": 0.9289426456292529,
+            "support": 1267.0
+          },
+          "weighted avg": {
+            "precision": 0.9295847128059069,
+            "recall": 0.9289660615627466,
+            "f1-score": 0.9289416275451879,
+            "support": 1267.0
+          }
+        }
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.9029,
+        "precision": 0.9043,
+        "recall": 0.9029,
+        "f1_score": 0.9028,
+        "confusion_matrix": [
+          [
+            590,
+            43
+          ],
+          [
+            80,
+            554
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.88      0.93      0.91       633\n        REAL       0.93      0.87      0.90       634\n\n    accuracy                           0.90      1267\n   macro avg       0.90      0.90      0.90      1267\nweighted avg       0.90      0.90      0.90      1267\n",
+        "classification_report_dict": {
+          "FAKE": {
+            "precision": 0.8805970149253731,
+            "recall": 0.9320695102685624,
+            "f1-score": 0.9056024558710668,
+            "support": 633.0
+          },
+          "REAL": {
+            "precision": 0.9279731993299832,
+            "recall": 0.8738170347003155,
+            "f1-score": 0.9000812347684809,
+            "support": 634.0
+          },
+          "accuracy": 0.9029202841357538,
+          "macro avg": {
+            "precision": 0.9042851071276782,
+            "recall": 0.902943272484439,
+            "f1-score": 0.9028418453197739,
+            "support": 1267.0
+          },
+          "weighted avg": {
+            "precision": 0.9043038033330469,
+            "recall": 0.9029202841357538,
+            "f1-score": 0.9028396664637744,
+            "support": 1267.0
+          }
+        }
+      }
+    }
+  },
+  "error_analysis": {
+    "Logistic Regression": {
+      "model_name": "Logistic Regression",
+      "total_samples": 1267,
+      "counts": {
+        "TP": 577,
+        "TN": 600,
+        "FP": 33,
+        "FN": 57
+      },
+      "total_errors": 90,
+      "error_rate": 0.071,
+      "false_positive_rate": 0.0521,
+      "false_negative_rate": 0.0899,
+      "group_stats": {
+        "TP": {
+          "count": 577,
+          "mean_confidence": 0.8184,
+          "median_confidence": 0.8472,
+          "max_confidence": 0.9931,
+          "high_confidence_count_ge_75": 405,
+          "mean_word_count": 899.1,
+          "median_word_count": 818.0
+        },
+        "TN": {
+          "count": 600,
+          "mean_confidence": 0.8085,
+          "median_confidence": 0.833,
+          "max_confidence": 0.9792,
+          "high_confidence_count_ge_75": 440,
+          "mean_word_count": 655.0,
+          "median_word_count": 425.5
+        },
+        "FP": {
+          "count": 33,
+          "mean_confidence": 0.6221,
+          "median_confidence": 0.5864,
+          "max_confidence": 0.9391,
+          "high_confidence_count_ge_75": 3,
+          "mean_word_count": 573.5,
+          "median_word_count": 595.0
+        },
+        "FN": {
+          "count": 57,
+          "mean_confidence": 0.6118,
+          "median_confidence": 0.6031,
+          "max_confidence": 0.8728,
+          "high_confidence_count_ge_75": 2,
+          "mean_word_count": 570.9,
+          "median_word_count": 464.0
+        }
+      },
+      "top_fp_terms": [
+        [
+          "trump",
+          169
+        ],
+        [
+          "clinton",
+          128
+        ],
+        [
+          "state",
+          93
+        ],
+        [
+          "said",
+          86
+        ],
+        [
+          "president",
+          79
+        ],
+        [
+          "obama",
+          74
+        ],
+        [
+          "republican",
+          69
+        ],
+        [
+          "hillary",
+          65
+        ],
+        [
+          "would",
+          55
+        ],
+        [
+          "democrat",
+          53
+        ],
+        [
+          "donald",
+          49
+        ],
+        [
+          "campaign",
+          48
+        ],
+        [
+          "year",
+          48
+        ],
+        [
+          "election",
+          47
+        ],
+        [
+          "percent",
+          45
+        ]
+      ],
+      "top_fn_terms": [
+        [
+          "trump",
+          182
+        ],
+        [
+          "people",
+          118
+        ],
+        [
+          "one",
+          115
+        ],
+        [
+          "clinton",
+          92
+        ],
+        [
+          "say",
+          90
+        ],
+        [
+          "state",
+          88
+        ],
+        [
+          "like",
+          80
+        ],
+        [
+          "make",
+          77
+        ],
+        [
+          "said",
+          76
+        ],
+        [
+          "u",
+          68
+        ],
+        [
+          "year",
+          62
+        ],
+        [
+          "woman",
+          61
+        ],
+        [
+          "also",
+          59
+        ],
+        [
+          "right",
+          57
+        ],
+        [
+          "world",
+          54
+        ]
+      ],
+      "fp_examples": [
+        {
+          "index": 334,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.9391,
+          "word_count": 595,
+          "snippet": "Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. By: Ben Shapiro November 4, 2016 Ambition can be dangerous. Not just for th..."
+        },
+        {
+          "index": 33,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.8805,
+          "word_count": 801,
+          "snippet": "Donald Trump Elected 45th President Of The United States Via AP : Donald Trump was elected America\u2019s 45th president Tuesday, an astonishing victory for a celebrity businessman and political novice who capitalized on voters\u2019 economic anxieties, took advantag..."
+        },
+        {
+          "index": 1259,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.8777,
+          "word_count": 1404,
+          "snippet": "Gauis Publius: TPP Has Picked Up a Powerful Enemy \u2014 Black Lives Matter Mark Warner, Virginia Ron Wyden, Oregon In both houses of Congress, these were the barest of margins \u2014 218 Yes votes in the House and 60 Yes votes in the Senate, in each case exactly the..."
+        },
+        {
+          "index": 127,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.7381,
+          "word_count": 174,
+          "snippet": "\u2018A noun, a verb and Donald Trump\u2019: Rubio seeks to seize on Murphy\u2019s flaw Print As Marco Rubio and Patrick Murphy squared off in the final debate of their Florida Senate race, the discussion turned to the Syrian civil war. Rubio, a former presidential candid..."
+        },
+        {
+          "index": 203,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.7263,
+          "word_count": 306,
+          "snippet": "8 POINTS VANISH IN 4 DAYS Home \u203a POLITICS | US NEWS \u203a 8 POINTS VANISH IN 4 DAYS 8 POINTS VANISH IN 4 DAYS 0 SHARES [10/28/16] Donald Trump has gained on Hillary Clinton during the past week, according to a new Washington Post-ABC News tracking poll , solidi..."
+        }
+      ],
+      "fn_examples": [
+        {
+          "index": 469,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.8728,
+          "word_count": 282,
+          "snippet": "TRUMP CALLED IT MONTHS AGO: Anthony Weiner threatens national security The FBI announced Friday it had uncovered news emails related to its investigation of former secretary of state Hillary Clinton\u2018s handling of classified information while conducting a se..."
+        },
+        {
+          "index": 545,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.7876,
+          "word_count": 181,
+          "snippet": "Do Trump's Groping, Clinton's Lying, &amp; Johnson's Honesty Disqualify Them from the Presidency? \"It's like we're testing the proposition that candidates themselves don't matter, that the only thing that matters is their party affiliation. We're offering u..."
+        },
+        {
+          "index": 255,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.7436,
+          "word_count": 179,
+          "snippet": "Many Clinton charity donors also got State Department awards under Hillary Twenty-two of the 37 corporations nominated for a prestigious State Department award \u2014 and six of the eight ultimate winners \u2014 while Hillary Clinton was Secretary of State were also ..."
+        },
+        {
+          "index": 885,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.7396,
+          "word_count": 114,
+          "snippet": "Clinton Foundation will continue to accept foreign money during Hillary's run Clinton, who resigned from her philanthropy's board of directors immediately after declaring her presidential campaign on Sunday, has drawn fire for her family foundation's accept..."
+        },
+        {
+          "index": 1129,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.7237,
+          "word_count": 510,
+          "snippet": "Pro-Lifers Take over Planned Parenthood's #PPShoutYourStory Pro-lifers have taken to social media to use Planned Parenthood's own campaign hashtag against them. Planned Parenthood centers and supporters across the country took to Facebook and Twitter encour..."
+        }
+      ]
+    },
+    "Multinomial Naive Bayes": {
+      "model_name": "Multinomial Naive Bayes",
+      "total_samples": 1267,
+      "counts": {
+        "TP": 554,
+        "TN": 590,
+        "FP": 43,
+        "FN": 80
+      },
+      "total_errors": 123,
+      "error_rate": 0.0971,
+      "false_positive_rate": 0.0679,
+      "false_negative_rate": 0.1262,
+      "group_stats": {
+        "TP": {
+          "count": 554,
+          "mean_confidence": 0.8986,
+          "median_confidence": 0.9663,
+          "max_confidence": 1.0,
+          "high_confidence_count_ge_75": 465,
+          "mean_word_count": 839.7,
+          "median_word_count": 784.0
+        },
+        "TN": {
+          "count": 590,
+          "mean_confidence": 0.883,
+          "median_confidence": 0.9286,
+          "max_confidence": 0.9999,
+          "high_confidence_count_ge_75": 493,
+          "mean_word_count": 663.5,
+          "median_word_count": 435.0
+        },
+        "FP": {
+          "count": 43,
+          "mean_confidence": 0.7315,
+          "median_confidence": 0.738,
+          "max_confidence": 0.9972,
+          "high_confidence_count_ge_75": 19,
+          "mean_word_count": 475.7,
+          "median_word_count": 430.0
+        },
+        "FN": {
+          "count": 80,
+          "mean_confidence": 0.6905,
+          "median_confidence": 0.6896,
+          "max_confidence": 0.9837,
+          "high_confidence_count_ge_75": 26,
+          "mean_word_count": 1076.6,
+          "median_word_count": 923.0
+        }
+      },
+      "top_fp_terms": [
+        [
+          "trump",
+          216
+        ],
+        [
+          "clinton",
+          151
+        ],
+        [
+          "state",
+          99
+        ],
+        [
+          "hillary",
+          91
+        ],
+        [
+          "said",
+          84
+        ],
+        [
+          "republican",
+          81
+        ],
+        [
+          "election",
+          69
+        ],
+        [
+          "president",
+          68
+        ],
+        [
+          "obama",
+          65
+        ],
+        [
+          "donald",
+          65
+        ],
+        [
+          "would",
+          60
+        ],
+        [
+          "democrat",
+          58
+        ],
+        [
+          "campaign",
+          54
+        ],
+        [
+          "vote",
+          51
+        ],
+        [
+          "year",
+          48
+        ]
+      ],
+      "top_fn_terms": [
+        [
+          "said",
+          401
+        ],
+        [
+          "one",
+          275
+        ],
+        [
+          "people",
+          265
+        ],
+        [
+          "clinton",
+          256
+        ],
+        [
+          "state",
+          202
+        ],
+        [
+          "black",
+          177
+        ],
+        [
+          "would",
+          176
+        ],
+        [
+          "trump",
+          176
+        ],
+        [
+          "year",
+          165
+        ],
+        [
+          "say",
+          164
+        ],
+        [
+          "time",
+          162
+        ],
+        [
+          "american",
+          161
+        ],
+        [
+          "also",
+          152
+        ],
+        [
+          "right",
+          142
+        ],
+        [
+          "president",
+          141
+        ]
+      ],
+      "fp_examples": [
+        {
+          "index": 334,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.9972,
+          "word_count": 595,
+          "snippet": "Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. By: Ben Shapiro November 4, 2016 Ambition can be dangerous. Not just for th..."
+        },
+        {
+          "index": 203,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.9925,
+          "word_count": 306,
+          "snippet": "8 POINTS VANISH IN 4 DAYS Home \u203a POLITICS | US NEWS \u203a 8 POINTS VANISH IN 4 DAYS 8 POINTS VANISH IN 4 DAYS 0 SHARES [10/28/16] Donald Trump has gained on Hillary Clinton during the past week, according to a new Washington Post-ABC News tracking poll , solidi..."
+        },
+        {
+          "index": 33,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.987,
+          "word_count": 801,
+          "snippet": "Donald Trump Elected 45th President Of The United States Via AP : Donald Trump was elected America\u2019s 45th president Tuesday, an astonishing victory for a celebrity businessman and political novice who capitalized on voters\u2019 economic anxieties, took advantag..."
+        },
+        {
+          "index": 1259,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.9809,
+          "word_count": 1404,
+          "snippet": "Gauis Publius: TPP Has Picked Up a Powerful Enemy \u2014 Black Lives Matter Mark Warner, Virginia Ron Wyden, Oregon In both houses of Congress, these were the barest of margins \u2014 218 Yes votes in the House and 60 Yes votes in the Senate, in each case exactly the..."
+        },
+        {
+          "index": 127,
+          "actual_label": "FAKE",
+          "predicted_label": "REAL",
+          "confidence": 0.9638,
+          "word_count": 174,
+          "snippet": "\u2018A noun, a verb and Donald Trump\u2019: Rubio seeks to seize on Murphy\u2019s flaw Print As Marco Rubio and Patrick Murphy squared off in the final debate of their Florida Senate race, the discussion turned to the Syrian civil war. Rubio, a former presidential candid..."
+        }
+      ],
+      "fn_examples": [
+        {
+          "index": 469,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.9837,
+          "word_count": 282,
+          "snippet": "TRUMP CALLED IT MONTHS AGO: Anthony Weiner threatens national security The FBI announced Friday it had uncovered news emails related to its investigation of former secretary of state Hillary Clinton\u2018s handling of classified information while conducting a se..."
+        },
+        {
+          "index": 1195,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.9367,
+          "word_count": 1981,
+          "snippet": "The plight of the bitter nerd: Why so many awkward, shy guys end up hating feminism It sounds corny to say it like that, but I don\u2019t know how to say it and be believed. I know that because, having experienced this emotion from the inside for most of my life..."
+        },
+        {
+          "index": 368,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.8927,
+          "word_count": 1205,
+          "snippet": "Cuba has a possible lung cancer vaccine that America can now test The United States and Cuba have taken major steps to end their 50 years of hostility, and some researchers think Americans could reap an unexpected benefit: better access to Cuban medical inn..."
+        },
+        {
+          "index": 178,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.8919,
+          "word_count": 1447,
+          "snippet": "MH370: If debris is part of missing plane, what's next? (CNN) If confirmed to be from missing Malaysia Airlines Flight 370, could a small portion of plane wing discovered on an Indian Ocean island be the clue investigators need to unlock one of aviation's b..."
+        },
+        {
+          "index": 918,
+          "actual_label": "REAL",
+          "predicted_label": "FAKE",
+          "confidence": 0.8774,
+          "word_count": 1222,
+          "snippet": "\"America has a simple ideology\": how one of Russia's top US experts explains America The United States comes up constantly when you talk to Russians about their country's place in the world. But the conversations tend to go a lot differently than many Ameri..."
+        }
+      ]
+    }
+  },
+  "dataset_bias": {
+    "length_by_class": {
+      "FAKE": {
+        "count": 3164,
+        "mean_words": 690.26,
+        "median_words": 433.0,
+        "std_words": 958.96,
+        "short_articles_lt_100_words": 343,
+        "long_articles_gt_1000_words": 642
+      },
+      "REAL": {
+        "count": 3171,
+        "mean_words": 883.12,
+        "median_words": 782.0,
+        "std_words": 723.02,
+        "short_articles_lt_100_words": 285,
+        "long_articles_gt_1000_words": 1036
+      }
+    },
+    "artifact_prevalence": [
+      {
+        "term": "republican",
+        "fake_pct": 14.73,
+        "real_pct": 50.14,
+        "abs_diff_pct": 35.41
+      },
+      {
+        "term": "gop",
+        "fake_pct": 4.74,
+        "real_pct": 33.46,
+        "abs_diff_pct": 28.72
+      },
+      {
+        "term": "said",
+        "fake_pct": 46.46,
+        "real_pct": 75.12,
+        "abs_diff_pct": 28.66
+      },
+      {
+        "term": "2016",
+        "fake_pct": 51.36,
+        "real_pct": 23.05,
+        "abs_diff_pct": 28.31
+      },
+      {
+        "term": "obama",
+        "fake_pct": 18.93,
+        "real_pct": 47.08,
+        "abs_diff_pct": 28.15
+      },
+      {
+        "term": "october",
+        "fake_pct": 26.9,
+        "real_pct": 6.18,
+        "abs_diff_pct": 20.72
+      },
+      {
+        "term": "washington",
+        "fake_pct": 16.88,
+        "real_pct": 35.64,
+        "abs_diff_pct": 18.76
+      },
+      {
+        "term": "share",
+        "fake_pct": 20.7,
+        "real_pct": 9.52,
+        "abs_diff_pct": 11.18
+      },
+      {
+        "term": "source",
+        "fake_pct": 15.52,
+        "real_pct": 6.09,
+        "abs_diff_pct": 9.43
+      },
+      {
+        "term": "november",
+        "fake_pct": 21.18,
+        "real_pct": 12.61,
+        "abs_diff_pct": 8.56
+      },
+      {
+        "term": "trump",
+        "fake_pct": 34.29,
+        "real_pct": 39.58,
+        "abs_diff_pct": 5.29
+      },
+      {
+        "term": "democrat",
+        "fake_pct": 5.85,
+        "real_pct": 10.85,
+        "abs_diff_pct": 5.0
+      },
+      {
+        "term": "image",
+        "fake_pct": 8.03,
+        "real_pct": 4.92,
+        "abs_diff_pct": 3.11
+      },
+      {
+        "term": "video",
+        "fake_pct": 15.39,
+        "real_pct": 12.36,
+        "abs_diff_pct": 3.03
+      },
+      {
+        "term": "clinton",
+        "fake_pct": 37.33,
+        "real_pct": 39.96,
+        "abs_diff_pct": 2.63
+      },
+      {
+        "term": "wire",
+        "fake_pct": 1.52,
+        "real_pct": 0.57,
+        "abs_diff_pct": 0.95
+      },
+      {
+        "term": "reuters",
+        "fake_pct": 2.34,
+        "real_pct": 2.78,
+        "abs_diff_pct": 0.44
+      },
+      {
+        "term": "hillary",
+        "fake_pct": 36.16,
+        "real_pct": 36.2,
+        "abs_diff_pct": 0.05
+      }
+    ],
+    "lr_top_features": {
+      "top_real": [
+        {
+          "feature": "said",
+          "weight": 3.7051
+        },
+        {
+          "feature": "republican",
+          "weight": 2.9692
+        },
+        {
+          "feature": "gop",
+          "weight": 2.7721
+        },
+        {
+          "feature": "obama",
+          "weight": 2.5805
+        },
+        {
+          "feature": "candidate",
+          "weight": 2.2178
+        },
+        {
+          "feature": "conservative",
+          "weight": 2.2084
+        },
+        {
+          "feature": "president",
+          "weight": 2.2022
+        },
+        {
+          "feature": "cruz",
+          "weight": 2.1478
+        },
+        {
+          "feature": "debate",
+          "weight": 2.0813
+        },
+        {
+          "feature": "sen",
+          "weight": 1.8953
+        },
+        {
+          "feature": "percent",
+          "weight": 1.8768
+        },
+        {
+          "feature": "fox news",
+          "weight": 1.8243
+        },
+        {
+          "feature": "state",
+          "weight": 1.8129
+        },
+        {
+          "feature": "sunday",
+          "weight": 1.8099
+        },
+        {
+          "feature": "attack",
+          "weight": 1.8005
+        }
+      ],
+      "top_fake": [
+        {
+          "feature": "october",
+          "weight": -4.4319
+        },
+        {
+          "feature": "november",
+          "weight": -2.7562
+        },
+        {
+          "feature": "article",
+          "weight": -2.6989
+        },
+        {
+          "feature": "share",
+          "weight": -2.6675
+        },
+        {
+          "feature": "hillary",
+          "weight": -2.5343
+        },
+        {
+          "feature": "source",
+          "weight": -2.3085
+        },
+        {
+          "feature": "russia",
+          "weight": -2.138
+        },
+        {
+          "feature": "election",
+          "weight": -2.107
+        },
+        {
+          "feature": "wikileaks",
+          "weight": -1.8271
+        },
+        {
+          "feature": "oct",
+          "weight": -1.826
+        },
+        {
+          "feature": "email",
+          "weight": -1.8193
+        },
+        {
+          "feature": "via",
+          "weight": -1.7687
+        },
+        {
+          "feature": "posted",
+          "weight": -1.7585
+        },
+        {
+          "feature": "fbi",
+          "weight": -1.6653
+        },
+        {
+          "feature": "war",
+          "weight": -1.5768
+        }
+      ]
+    },
+    "nb_top_features": {
+      "top_real": [
+        {
+          "feature": "front runner",
+          "log_odds": 2.9878
+        },
+        {
+          "feature": "rubio",
+          "log_odds": 2.9772
+        },
+        {
+          "feature": "cruz",
+          "log_odds": 2.9161
+        },
+        {
+          "feature": "pushing tax",
+          "log_odds": 2.8727
+        },
+        {
+          "feature": "obamacare pushing",
+          "log_odds": 2.868
+        },
+        {
+          "feature": "dismantling obamacare",
+          "log_odds": 2.868
+        },
+        {
+          "feature": "early list",
+          "log_odds": 2.868
+        },
+        {
+          "feature": "rule dismantling",
+          "log_odds": 2.868
+        },
+        {
+          "feature": "killing obama",
+          "log_odds": 2.868
+        },
+        {
+          "feature": "reform early",
+          "log_odds": 2.8679
+        },
+        {
+          "feature": "boehner",
+          "log_odds": 2.838
+        },
+        {
+          "feature": "tax reform",
+          "log_odds": 2.767
+        },
+        {
+          "feature": "administration rule",
+          "log_odds": 2.756
+        },
+        {
+          "feature": "contributed report",
+          "log_odds": 2.7148
+        },
+        {
+          "feature": "jeb bush",
+          "log_odds": 2.6858
+        }
+      ],
+      "top_fake": [
+        {
+          "feature": "standing rock",
+          "log_odds": -2.8538
+        },
+        {
+          "feature": "pic",
+          "log_odds": -2.6403
+        },
+        {
+          "feature": "weiner",
+          "log_odds": -2.5992
+        },
+        {
+          "feature": "swipe left",
+          "log_odds": -2.588
+        },
+        {
+          "feature": "rt",
+          "log_odds": -2.582
+        },
+        {
+          "feature": "dakota access",
+          "log_odds": -2.5668
+        },
+        {
+          "feature": "pic twitter",
+          "log_odds": -2.557
+        },
+        {
+          "feature": "ru",
+          "log_odds": -2.5245
+        },
+        {
+          "feature": "november th",
+          "log_odds": -2.5177
+        },
+        {
+          "feature": "podesta email",
+          "log_odds": -2.5128
+        },
+        {
+          "feature": "facebook comment",
+          "log_odds": -2.5124
+        },
+        {
+          "feature": "voting machine",
+          "log_odds": -2.4943
+        },
+        {
+          "feature": "posted october",
+          "log_odds": -2.4919
+        },
+        {
+          "feature": "access pipeline",
+          "log_odds": -2.4795
+        },
+        {
+          "feature": "share twitter",
+          "log_odds": -2.4342
+        }
+      ]
+    }
+  },
+  "lime_explanations": [
+    {
+      "case_label": "True Positive (REAL)",
+      "actual_label": "REAL",
+      "model_name": "Logistic Regression",
+      "snippet": "Democrats, Republicans in tight races as Iowans prepare to caucus As Iowans prepare to cast the first votes in the presidential nominating process Monday, Texas Sen. Ted Cruz and Vermont Sen. Bernie Sanders hoped to defy",
+      "explanation": {
+        "prediction": "REAL",
+        "probabilities": {
+          "FAKE": 0.0069,
+          "REAL": 0.9931
+        },
+        "feature_weights": [
+          [
+            "first",
+            0.0177
+          ],
+          [
+            "though",
+            0.0166
+          ],
+          [
+            "estate",
+            0.0165
+          ],
+          [
+            "hinder",
+            0.0159
+          ],
+          [
+            "anxiously",
+            0.0157
+          ],
+          [
+            "on",
+            0.0148
+          ],
+          [
+            "same",
+            0.0122
+          ],
+          [
+            "forming",
+            0.0025
+          ]
+        ],
+        "local_pred_score": 1.003,
+        "intercept": 0.891
+      }
+    },
+    {
+      "case_label": "True Positive (REAL)",
+      "actual_label": "REAL",
+      "model_name": "Multinomial Naive Bayes",
+      "snippet": "Democrats, Republicans in tight races as Iowans prepare to caucus As Iowans prepare to cast the first votes in the presidential nominating process Monday, Texas Sen. Ted Cruz and Vermont Sen. Bernie Sanders hoped to defy",
+      "explanation": {
+        "prediction": "REAL",
+        "probabilities": {
+          "FAKE": 0.0,
+          "REAL": 1.0
+        },
+        "feature_weights": [
+          [
+            "d",
+            0.0016
+          ],
+          [
+            "though",
+            0.0015
+          ],
+          [
+            "polling",
+            0.0014
+          ],
+          [
+            "well",
+            0.0012
+          ],
+          [
+            "sprint",
+            0.0011
+          ],
+          [
+            "group",
+            0.001
+          ],
+          [
+            "visiting",
+            0.0008
+          ],
+          [
+            "Those",
+            0.0008
+          ]
+        ],
+        "local_pred_score": 1.0014,
+        "intercept": 0.9921
+      }
+    },
+    {
+      "case_label": "True Negative (FAKE)",
+      "actual_label": "FAKE",
+      "model_name": "Logistic Regression",
+      "snippet": "Team Clinton: Let\u2019s Talk About Russia, Not the WikiLeaks Emails Washington Free Beacon October 26, 2016 Hillary Clinton, Tim Kaine and every one of their Democratic surrogates have pivoted to attacking Russia\u2019s role in t",
+      "explanation": {
+        "prediction": "FAKE",
+        "probabilities": {
+          "FAKE": 0.9792,
+          "REAL": 0.0208
+        },
+        "feature_weights": [
+          [
+            "October",
+            -0.0301
+          ],
+          [
+            "article",
+            -0.0219
+          ],
+          [
+            "WikiLeaks",
+            -0.0184
+          ],
+          [
+            "Podesta",
+            -0.0169
+          ],
+          [
+            "Russia",
+            -0.0139
+          ],
+          [
+            "Share",
+            -0.0107
+          ],
+          [
+            "posted",
+            -0.008
+          ],
+          [
+            "Emails",
+            -0.0072
+          ]
+        ],
+        "local_pred_score": 0.0049,
+        "intercept": 0.132
+      }
+    },
+    {
+      "case_label": "True Negative (FAKE)",
+      "actual_label": "FAKE",
+      "model_name": "Multinomial Naive Bayes",
+      "snippet": "Team Clinton: Let\u2019s Talk About Russia, Not the WikiLeaks Emails Washington Free Beacon October 26, 2016 Hillary Clinton, Tim Kaine and every one of their Democratic surrogates have pivoted to attacking Russia\u2019s role in t",
+      "explanation": {
+        "prediction": "FAKE",
+        "probabilities": {
+          "FAKE": 0.9697,
+          "REAL": 0.0303
+        },
+        "feature_weights": [
+          [
+            "WikiLeaks",
+            -0.0931
+          ],
+          [
+            "Podesta",
+            -0.0803
+          ],
+          [
+            "article",
+            -0.0458
+          ],
+          [
+            "Emails",
+            -0.031
+          ],
+          [
+            "October",
+            -0.029
+          ],
+          [
+            "Share",
+            -0.0273
+          ],
+          [
+            "posted",
+            -0.0211
+          ],
+          [
+            "Russia",
+            -0.0145
+          ]
+        ],
+        "local_pred_score": -0.0015,
+        "intercept": 0.3406
+      }
+    },
+    {
+      "case_label": "False Positive (FAKE\u2192REAL)",
+      "actual_label": "FAKE",
+      "model_name": "Logistic Regression",
+      "snippet": "Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. By: Ben Shapiro November 4, 2016 Ambit",
+      "explanation": {
+        "prediction": "REAL",
+        "probabilities": {
+          "FAKE": 0.0609,
+          "REAL": 0.9391
+        },
+        "feature_weights": [
+          [
+            "Republican",
+            0.068
+          ],
+          [
+            "handily",
+            0.0367
+          ],
+          [
+            "Now",
+            0.0309
+          ],
+          [
+            "rejected",
+            0.0298
+          ],
+          [
+            "love",
+            0.0262
+          ],
+          [
+            "Clinton",
+            0.0241
+          ],
+          [
+            "This",
+            0.0121
+          ],
+          [
+            "order",
+            0.011
+          ]
+        ],
+        "local_pred_score": 0.93,
+        "intercept": 0.6912
+      }
+    },
+    {
+      "case_label": "False Positive (FAKE\u2192REAL)",
+      "actual_label": "FAKE",
+      "model_name": "Multinomial Naive Bayes",
+      "snippet": "Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. Christie Lost Republicans The 2012 Election. He May Be Losing Them The 2016 Election, Too. By: Ben Shapiro November 4, 2016 Ambit",
+      "explanation": {
+        "prediction": "REAL",
+        "probabilities": {
+          "FAKE": 0.0028,
+          "REAL": 0.9972
+        },
+        "feature_weights": [
+          [
+            "out",
+            0.0141
+          ],
+          [
+            "just",
+            0.0111
+          ],
+          [
+            "Clinton",
+            0.0101
+          ],
+          [
+            "rejected",
+            0.0083
+          ],
+          [
+            "love",
+            0.0083
+          ],
+          [
+            "politics",
+            0.0077
+          ],
+          [
+            "rumors",
+            0.0065
+          ],
+          [
+            "party",
+            0.0054
+          ]
+        ],
+        "local_pred_score": 1.0003,
+        "intercept": 0.9287
+      }
+    },
+    {
+      "case_label": "False Negative (REAL\u2192FAKE)",
+      "actual_label": "REAL",
+      "model_name": "Logistic Regression",
+      "snippet": "TRUMP CALLED IT MONTHS AGO: Anthony Weiner threatens national security The FBI announced Friday it had uncovered news emails related to its investigation of former secretary of state Hillary Clinton\u2018s handling of classif",
+      "explanation": {
+        "prediction": "FAKE",
+        "probabilities": {
+          "FAKE": 0.8728,
+          "REAL": 0.1272
+        },
+        "feature_weights": [
+          [
+            "Hillary",
+            -0.0431
+          ],
+          [
+            "Weiner",
+            -0.042
+          ],
+          [
+            "Huma",
+            -0.0297
+          ],
+          [
+            "FBI",
+            -0.0289
+          ],
+          [
+            "said",
+            0.0246
+          ],
+          [
+            "security",
+            0.0218
+          ],
+          [
+            "Abedin",
+            -0.0215
+          ],
+          [
+            "former",
+            0.0212
+          ]
+        ],
+        "local_pred_score": 0.1216,
+        "intercept": 0.2191
+      }
+    },
+    {
+      "case_label": "False Negative (REAL\u2192FAKE)",
+      "actual_label": "REAL",
+      "model_name": "Multinomial Naive Bayes",
+      "snippet": "TRUMP CALLED IT MONTHS AGO: Anthony Weiner threatens national security The FBI announced Friday it had uncovered news emails related to its investigation of former secretary of state Hillary Clinton\u2018s handling of classif",
+      "explanation": {
+        "prediction": "FAKE",
+        "probabilities": {
+          "FAKE": 0.9837,
+          "REAL": 0.0163
+        },
+        "feature_weights": [
+          [
+            "Weiner",
+            -0.0659
+          ],
+          [
+            "Huma",
+            -0.0513
+          ],
+          [
+            "Anthony",
+            -0.0427
+          ],
+          [
+            "Abedin",
+            -0.0396
+          ],
+          [
+            "sexting",
+            -0.021
+          ],
+          [
+            "information",
+            -0.0144
+          ],
+          [
+            "mile",
+            0.0118
+          ],
+          [
+            "bringing",
+            0.0077
+          ]
+        ],
+        "local_pred_score": -0.0013,
+        "intercept": 0.2141
+      }
+    }
+  ],
+  "external_evaluations": [
+    {
+      "dataset_name": "FakeNewsNet (PolitiFact)",
+      "total_samples": 1051,
+      "fake_count": 431,
+      "real_count": 620,
+      "avg_word_count": 9.5,
+      "oov_stats": {
+        "total_tokens": 7157,
+        "oov_tokens": 782,
+        "oov_rate": 0.1093,
+        "zero_overlap_docs": 6,
+        "zero_overlap_pct": 0.57
+      },
+      "models": {
+        "Logistic Regression": {
+          "accuracy": 0.5005,
+          "precision": 0.707,
+          "recall": 0.5005,
+          "f1_score": 0.4247,
+          "confusion_matrix": [
+            [
+              417,
+              14
+            ],
+            [
+              511,
+              109
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.45      0.97      0.61       431\n        REAL       0.89      0.18      0.29       620\n\n    accuracy                           0.50      1051\n   macro avg       0.67      0.57      0.45      1051\nweighted avg       0.71      0.50      0.42      1051\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.44935344827586204,
+              "recall": 0.9675174013921114,
+              "f1-score": 0.6136865342163356,
+              "support": 431.0
+            },
+            "REAL": {
+              "precision": 0.8861788617886179,
+              "recall": 0.17580645161290323,
+              "f1-score": 0.2934051144010767,
+              "support": 620.0
+            },
+            "accuracy": 0.5004757373929591,
+            "macro avg": {
+              "precision": 0.66776615503224,
+              "recall": 0.5716619265025074,
+              "f1-score": 0.45354582430870616,
+              "support": 1051.0
+            },
+            "weighted avg": {
+              "precision": 0.7070430356953755,
+              "recall": 0.5004757373929591,
+              "f1-score": 0.42474792309791454,
+              "support": 1051.0
+            }
+          },
+          "roc_auc": 0.701
+        },
+        "Multinomial Naive Bayes": {
+          "accuracy": 0.6927,
+          "precision": 0.7003,
+          "recall": 0.6927,
+          "f1_score": 0.6947,
+          "confusion_matrix": [
+            [
+              296,
+              135
+            ],
+            [
+              188,
+              432
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.61      0.69      0.65       431\n        REAL       0.76      0.70      0.73       620\n\n    accuracy                           0.69      1051\n   macro avg       0.69      0.69      0.69      1051\nweighted avg       0.70      0.69      0.69      1051\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.6115702479338843,
+              "recall": 0.6867749419953596,
+              "f1-score": 0.6469945355191257,
+              "support": 431.0
+            },
+            "REAL": {
+              "precision": 0.7619047619047619,
+              "recall": 0.6967741935483871,
+              "f1-score": 0.7278854254422915,
+              "support": 620.0
+            },
+            "accuracy": 0.69267364414843,
+            "macro avg": {
+              "precision": 0.6867375049193231,
+              "recall": 0.6917745677718734,
+              "f1-score": 0.6874399804807085,
+              "support": 1051.0
+            },
+            "weighted avg": {
+              "precision": 0.7002547376217474,
+              "recall": 0.69267364414843,
+              "f1-score": 0.694713233665998,
+              "support": 1051.0
+            }
+          },
+          "roc_auc": 0.7621
+        }
+      }
+    },
+    {
+      "dataset_name": "LIAR (Binary Test)",
+      "total_samples": 790,
+      "fake_count": 341,
+      "real_count": 449,
+      "avg_word_count": 18.03,
+      "oov_stats": {
+        "total_tokens": 8309,
+        "oov_tokens": 588,
+        "oov_rate": 0.0708,
+        "zero_overlap_docs": 0,
+        "zero_overlap_pct": 0.0
+      },
+      "models": {
+        "Logistic Regression": {
+          "accuracy": 0.4595,
+          "precision": 0.5208,
+          "recall": 0.4595,
+          "f1_score": 0.3956,
+          "confusion_matrix": [
+            [
+              288,
+              53
+            ],
+            [
+              374,
+              75
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.44      0.84      0.57       341\n        REAL       0.59      0.17      0.26       449\n\n    accuracy                           0.46       790\n   macro avg       0.51      0.51      0.42       790\nweighted avg       0.52      0.46      0.40       790\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.4350453172205438,
+              "recall": 0.844574780058651,
+              "f1-score": 0.5742771684945165,
+              "support": 341.0
+            },
+            "REAL": {
+              "precision": 0.5859375,
+              "recall": 0.16703786191536749,
+              "f1-score": 0.25996533795493937,
+              "support": 449.0
+            },
+            "accuracy": 0.45949367088607596,
+            "macro avg": {
+              "precision": 0.5104914086102719,
+              "recall": 0.5058063209870093,
+              "f1-score": 0.41712125322472793,
+              "support": 790.0
+            },
+            "weighted avg": {
+              "precision": 0.5208055578129183,
+              "recall": 0.45949367088607596,
+              "f1-score": 0.39563664708657964,
+              "support": 790.0
+            }
+          },
+          "roc_auc": 0.4923
+        },
+        "Multinomial Naive Bayes": {
+          "accuracy": 0.5418,
+          "precision": 0.5249,
+          "recall": 0.5418,
+          "f1_score": 0.5233,
+          "confusion_matrix": [
+            [
+              106,
+              235
+            ],
+            [
+              127,
+              322
+            ]
+          ],
+          "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.45      0.31      0.37       341\n        REAL       0.58      0.72      0.64       449\n\n    accuracy                           0.54       790\n   macro avg       0.52      0.51      0.50       790\nweighted avg       0.52      0.54      0.52       790\n",
+          "classification_report_dict": {
+            "FAKE": {
+              "precision": 0.45493562231759654,
+              "recall": 0.31085043988269795,
+              "f1-score": 0.3693379790940767,
+              "support": 341.0
+            },
+            "REAL": {
+              "precision": 0.578096947935368,
+              "recall": 0.7171492204899778,
+              "f1-score": 0.6401590457256461,
+              "support": 449.0
+            },
+            "accuracy": 0.5417721518987342,
+            "macro avg": {
+              "precision": 0.5165162851264823,
+              "recall": 0.5139998301863379,
+              "f1-score": 0.5047485124098614,
+              "support": 790.0
+            },
+            "weighted avg": {
+              "precision": 0.5249349073838996,
+              "recall": 0.5417721518987342,
+              "f1-score": 0.5232603321542978,
+              "support": 790.0
+            }
+          },
+          "roc_auc": 0.5098
+        }
+      }
+    }
+  ]
+}

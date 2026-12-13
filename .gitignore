@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Datasets (excluded; app uses saved models/ and loaders auto-download data)
+data/
+
+# Python caches & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing & coverage artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets & environment configuration
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.secret
+secrets.toml
+.streamlit/secrets.toml
+
+# OS & Editor temporary files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Explicitly preserve trained model artifacts and reports
+!models/
+!models/*.joblib
+!models/*.json
+!reports/

@@ -1,0 +1,73 @@
+========================================================================
+SMART FAKE NEWS DETECTION — AUTOMATED TEST EXECUTION REPORT
+========================================================================
+Generated At      : 2026-12-13 18:45:55 UTC
+Exit Status       : 0 (SUCCESS)
+Total Tests Run   : 57
+Total Passed      : 57
+Total Failed      : 0
+Total Skipped     : 0
+------------------------------------------------------------------------
+
+PASSED TEST CASES:
+  [PASS] tests/test_advanced_validation.py::TestAdvancedValidation::test_five_fold_stratified_cv_metrics_and_oof (0.124s)
+  [PASS] tests/test_advanced_validation.py::TestAdvancedValidation::test_false_positive_and_false_negative_analysis_matches_confusion_matrix (0.001s)
+  [PASS] tests/test_advanced_validation.py::TestAdvancedValidation::test_dataset_bias_extracts_length_and_top_features (0.026s)
+  [PASS] tests/test_advanced_validation.py::TestAdvancedValidation::test_end_to_end_advanced_orchestrator_in_tmp_path (2.252s)
+  [PASS] tests/test_app.py::TestStreamlitApp::test_app_renders_home_page_without_errors (0.315s)
+  [PASS] tests/test_app.py::TestStreamlitApp::test_navigation_to_all_pages (0.430s)
+  [PASS] tests/test_app.py::TestStreamlitApp::test_news_prediction_empty_input_shows_error (0.138s)
+  [PASS] tests/test_app.py::TestStreamlitApp::test_news_prediction_with_valid_article (0.157s)
+  [PASS] tests/test_app.py::TestStreamlitApp::test_news_prediction_with_lime_checkbox (0.291s)
+  [PASS] tests/test_data_loader.py::TestDataLoader::test_missing_dataset_raises_file_not_found (0.000s)
+  [PASS] tests/test_data_loader.py::TestDataLoader::test_load_unified_csv_dataset (0.002s)
+  [PASS] tests/test_data_loader.py::TestDataLoader::test_load_invalid_schema_raises_value_error (0.001s)
+  [PASS] tests/test_data_loader.py::TestDataLoader::test_dataset_summary_statistics (0.003s)
+  [PASS] tests/test_data_loader.py::TestDataLoader::test_download_dataset_with_mocked_http (0.001s)
+  [PASS] tests/test_explainability.py::TestExplainabilityLIME::test_lime_explains_both_lr_and_nb (0.058s)
+  [PASS] tests/test_explainability.py::TestExplainabilityLIME::test_lime_empty_input_raises_value_error (0.000s)
+  [PASS] tests/test_explainability.py::TestExplainabilityLIME::test_lime_plot_saves_png (0.063s)
+  [PASS] tests/test_external_evaluation.py::TestExternalEvaluation::test_load_fakenewsnet_politifact_from_csvs (0.002s)
+  [PASS] tests/test_external_evaluation.py::TestExternalEvaluation::test_load_liar_binary_test_filters_ambiguous_labels (0.003s)
+  [PASS] tests/test_external_evaluation.py::TestExternalEvaluation::test_missing_external_files_raise_file_not_found (0.000s)
+  [PASS] tests/test_external_evaluation.py::TestExternalEvaluation::test_compute_oov_rate_and_external_evaluation (0.020s)
+  [PASS] tests/test_integration.py::TestEndToEndIntegration::test_full_pipeline_from_csv_to_saved_prediction (0.146s)
+  [PASS] tests/test_integration.py::TestEndToEndIntegration::test_saved_project_model_loads_and_predicts_if_present (0.034s)
+  [PASS] tests/test_model.py::TestVectorizationAndModels::test_tfidf_fit_only_on_training_split_no_leakage (0.001s)
+  [PASS] tests/test_model.py::TestVectorizationAndModels::test_stratified_split_preserves_class_balance (0.002s)
+  [PASS] tests/test_model.py::TestVectorizationAndModels::test_both_models_train_and_produce_valid_evaluation_metrics (0.016s)
+  [PASS] tests/test_model.py::TestVectorizationAndModels::test_train_and_evaluate_saves_artifacts_and_reports (0.152s)
+  [PASS] tests/test_model.py::TestVectorizationAndModels::test_plotting_helpers_create_figures (0.096s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_missing_trained_model_raises_file_not_found (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_model_loading_succeeds (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_normal_english_news_article (0.004s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_real_and_fake_news_like_samples_return_valid_schema (0.008s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_very_short_text (0.004s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_long_article (0.011s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[    \n\t   ] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[!@#$%^&*()_+=-] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[1234567890] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[None] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[42] (0.000s)
+  [PASS] tests/test_prediction.py::TestPredictionModule::test_predict_invalid_inputs_raise_value_error[bad_input6] (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_lowercase_conversion (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_punctuation_and_special_character_removal (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_stop_word_removal (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_lemmatization_and_stemming_modes (0.003s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_mutually_exclusive_lemmatization_and_stemming (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_empty_and_whitespace_handling_in_preprocess (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_special_characters_only_clean_to_empty (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_numeric_only_input_cleans_to_empty (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_invalid_non_string_input_raises_value_error (0.000s)
+  [PASS] tests/test_preprocessing.py::TestTextPreprocessing::test_preprocess_with_details_returns_all_stages (0.003s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_empty_input (0.000s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_whitespace_only_input (0.000s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_special_characters_only (0.000s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_numeric_only_input (0.000s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_invalid_type_input (0.000s)
+  [PASS] tests/test_preprocessing.py::TestInputValidation::test_validate_very_short_meaningful_text (0.000s)
+
+FAILED / ERROR TEST DETAILS:
+  None — all executed tests passed.
+========================================================================

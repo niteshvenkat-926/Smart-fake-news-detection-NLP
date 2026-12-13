@@ -1,0 +1,49 @@
+========================================================================
+SMART FAKE NEWS DETECTION — MODEL EVALUATION REPORT
+========================================================================
+
+DATASET SUMMARY:
+  Total Articles : 6335
+  Train Samples  : 5068
+  Test Samples   : 1267
+  FAKE Count     : 3164
+  REAL Count     : 3171
+
+SELECTED BEST MODEL: Logistic Regression
+------------------------------------------------------------------------
+
+Model: Logistic Regression
+  Accuracy  : 0.9290 (92.90%)
+  Precision : 0.9296
+  Recall    : 0.9290
+  F1-Score  : 0.9289
+  Confusion Matrix [[TN, FP], [FN, TP]]: [[600, 33], [57, 577]]
+
+  Classification Report:
+                  precision    recall  f1-score   support
+    
+            FAKE       0.91      0.95      0.93       633
+            REAL       0.95      0.91      0.93       634
+    
+        accuracy                           0.93      1267
+       macro avg       0.93      0.93      0.93      1267
+    weighted avg       0.93      0.93      0.93      1267
+------------------------------------------------------------------------
+
+Model: Multinomial Naive Bayes
+  Accuracy  : 0.9029 (90.29%)
+  Precision : 0.9043
+  Recall    : 0.9029
+  F1-Score  : 0.9028
+  Confusion Matrix [[TN, FP], [FN, TP]]: [[590, 43], [80, 554]]
+
+  Classification Report:
+                  precision    recall  f1-score   support
+    
+            FAKE       0.88      0.93      0.91       633
+            REAL       0.93      0.87      0.90       634
+    
+        accuracy                           0.90      1267
+       macro avg       0.90      0.90      0.90      1267
+    weighted avg       0.90      0.90      0.90      1267
+------------------------------------------------------------------------
