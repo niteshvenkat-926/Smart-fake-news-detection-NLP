@@ -37,6 +37,7 @@ from src.predict import (
     load_artifacts,
     predict_news,
 )
+from src.preprocessing import ensure_nltk_resources
 from src.train import train_and_evaluate
 
 st.set_page_config(
@@ -57,6 +58,12 @@ SAMPLE_FAKE_NEWS = (
     "every morning cures every disease overnight and big pharma is hiding the truth "
     "from the public! Share before they delete this!!"
 )
+
+
+@st.cache_resource
+def init_nltk_resources() -> dict[str, bool]:
+    """Ensure required NLTK corpora are available on cloud cold start."""
+    return ensure_nltk_resources(download_if_missing=True)
 
 
 @st.cache_resource
@@ -550,6 +557,7 @@ def render_about_page() -> None:
 
 def main() -> None:
     """Main Streamlit application entrypoint."""
+    init_nltk_resources()
     inject_custom_css()
 
     st.sidebar.title("Navigation")
