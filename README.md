@@ -49,7 +49,7 @@ fake_news_detection/
 │   ├── external_evaluation.py   # FakeNewsNet & LIAR cross-domain evaluation
 │   └── run_advanced_validation.py # Advanced validation & report orchestrator
 └── tests/
-    ├── conftest.py              # Automated test_report.txt generator
+    ├── conftest.py              # Automated test_report.txt 
     ├── test_preprocessing.py
     ├── test_data_loader.py
     ├── test_model.py
@@ -149,10 +149,19 @@ pytest --cov=src --cov-report=html
 - **Not Fact-Checking**: The model evaluates statistical TF-IDF word/phrase patterns rather than factual truth or external evidence.
 - **Confidence Score Caveat**: The confidence score is a classifier probability estimate (`predict_proba`) on learned training patterns, **not** a verified probability that a claim is true or false.
 - **Temporal & Domain Shift**: News vocabulary evolves continuously; articles from unfamiliar domains, satire, or short headlines with minimal context may yield lower reliability.
+## 12. Dataset Attribution
 
-## 12. Dataset Attribution & Licensing
-- **Primary Training Corpus**: George McIntire's `fake_or_real_news` dataset (accessed via `lutzhamel/fake-news` mirror), used for academic and educational NLP research.
-- **External Benchmarks**:
-  - **FakeNewsNet (PolitiFact subset)**: Shu et al. (`KaiDMML/FakeNewsNet`, Apache-2.0 repository; dataset intended for non-commercial academic research).
-  - **LIAR Benchmark**: Wang (ACL 2017, `thiagorainmaker77/liar_dataset`; academic research benchmark).
-- **Project Code**: Intended for educational and M.Tech CSE research demonstration. Add an explicit `LICENSE` file (e.g., MIT) before public distribution if desired.
+### 12.1 Primary Training Dataset
+
+- **Dataset:** `fake_or_real_news`
+- **Original Author:** George McIntire
+- **Source:** `lutzhamel/fake-news` (GitHub mirror)
+- **Purpose:** Used as the primary training corpus for developing and evaluating the fake news detection models in this project.
+- **Usage:** Academic, educational, and NLP research purposes.
+
+### 12.2 External Evaluation Benchmarks
+
+The following publicly available datasets are referenced as external benchmarks for evaluating model performance and generalization:
+
+- **FakeNewsNet (PolitiFact Subset):** Introduced by Shu et al. and available through the `KaiDMML/FakeNewsNet` GitHub repository. The repository specifies Apache License 2.0; however, dataset content may have separate usage restrictions. The dataset is referenced for academic research and benchmarking.
+- **LIAR Dataset:** Introduced by Wang (ACL 2017) and available through the `thiagorainmaker77/liar_dataset` repository. It is used as an academic benchmark for research on fake news and political claim classification..
